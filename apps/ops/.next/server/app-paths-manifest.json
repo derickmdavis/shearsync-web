@@ -2,6 +2,7 @@
   "/_global-error/page": "app/_global-error/page.js",
   "/_not-found/page": "app/_not-found/page.js",
   "/accounts/page": "app/accounts/page.js",
+  "/api/ops/[...path]/route": "app/api/ops/[...path]/route.js",
   "/automations/page": "app/automations/page.js",
   "/content/page": "app/content/page.js",
   "/health/page": "app/health/page.js",

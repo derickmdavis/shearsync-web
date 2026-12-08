@@ -2,6 +2,7 @@
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
   "/accounts/page": "/accounts",
+  "/api/ops/[...path]/route": "/api/ops/[...path]",
   "/automations/page": "/automations",
   "/content/page": "/content",
   "/health/page": "/health",
